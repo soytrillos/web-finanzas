@@ -1,0 +1,5 @@
+{
+  "name": "Finanzas Personales",
+  "description": "Aplicación de control de gastos y deudas con calculadora de viabilidad para compras a cuotas.",
+  "requestFramePermissions": []
+}
